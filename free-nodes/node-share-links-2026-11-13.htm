@@ -268,19 +268,9 @@ A：完全不需要。Shadowrocket是App Store上架的正规应用，功能完�
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 的混淆和协议设置如何选择才能绕过封锁？</h5></div>
+    <div class="panel-heading"><h5>V2Ray QUIC 模式在高丢包网络的优势？</h5></div>
     <div class="panel-body">
-        选择模拟 HTTPS 的混淆方式如 tls1.2_ticket_auth，并搭配 AEAD 或协议插件，可以有效隐藏流量特征，降低被封锁风险。不同网络环境需测试选择最优组合。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash 运行在低配设备上卡顿，如何减轻资源占用？</h5></div>
-    <div class="panel-body">
-        减少 rule-provider 数量、关闭不必要的日志与统计、降低 DNS 轮询频率并禁用内置测速；若使用 TUN 模式，可改为代理模式减少内核负担。必要时升级到更高性能的设备或使用更轻量内核。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 精确端口分流如何提升游戏连接？</h5></div>
-    <div class="panel-body">
-        Sing-box 可按端口设置流量分流规则，将游戏流量分配到低延迟节点。结合策略组使用，可保证游戏连接稳定，减少延迟和掉线，提高流畅度和网络体验。<hr />    </div>
+        QUIC 基于 UDP 支持多路复用和零握手，减少延迟和丢包。适合视频、游戏和即时通讯流量，保证高丢包环境下网络稳定性和访问速度，提高整体体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Sing-box 如何保证规则订阅的实时更新？</h5></div>
@@ -288,9 +278,14 @@ A：完全不需要。Shadowrocket是App Store上架的正规应用，功能完�
         Sing-box 支持远程规则订阅 URL，可设置定期自动更新频率，如每小时或每天。自动更新保证节点和规则保持最新，减少手动维护，提高访问速度和分流效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Surfboard 能否同步 Quantumult X 的规则？</h5></div>
+    <div class="panel-heading"><h5>Trojan 协议的安全性如何？</h5></div>
     <div class="panel-body">
-        Surfboard 的规则语法与 Quantumult X 相似，但并非完全兼容。部分策略组或脚本需手动修改格式方能正常使用，因此不建议直接复制，最好通过转换工具处理。<hr />    </div>
+        Trojan 使用与 HTTPS 类似的 TLS 加密通道，使其数据流难以与普通网页访问区分。它兼具隐蔽性与安全性，几乎无法被防火墙检测。Trojan 协议的主要优势在于稳定、安全、兼容性强，因此广受高级用户青睐。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Clash 运行在低配设备上卡顿，如何减轻资源占用？</h5></div>
+    <div class="panel-body">
+        减少 rule-provider 数量、关闭不必要的日志与统计、降低 DNS 轮询频率并禁用内置测速；若使用 TUN 模式，可改为代理模式减少内核负担。必要时升级到更高性能的设备或使用更轻量内核。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Hysteria2 的 QUIC 协议相比 TCP 有什么优势？</h5></div>
@@ -298,9 +293,9 @@ A：完全不需要。Shadowrocket是App Store上架的正规应用，功能完�
         QUIC 协议基于 UDP，减少了握手延迟，支持多路复用和拥塞控制优化。Hysteria2 利用 QUIC 提供更低延迟、更高稳定性的网络连接，尤其适合高延迟或丢包环境。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray QUIC 模式在高丢包网络的优势？</h5></div>
+    <div class="panel-heading"><h5>Surfboard 能否同步 Quantumult X 的规则？</h5></div>
     <div class="panel-body">
-        QUIC 基于 UDP 支持多路复用和零握手，减少延迟和丢包。适合视频、游戏和即时通讯流量，保证高丢包环境下网络稳定性和访问速度，提高整体体验。<hr />    </div>
+        Surfboard 的规则语法与 Quantumult X 相似，但并非完全兼容。部分策略组或脚本需手动修改格式方能正常使用，因此不建议直接复制，最好通过转换工具处理。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Hiddify Next 用户带宽限制如何配置？</h5></div>
@@ -308,14 +303,19 @@ A：完全不需要。Shadowrocket是App Store上架的正规应用，功能完�
         管理员可为每个用户设置上传、下载和总流量上限，超出限制可自动降速或阻止访问。保证服务器资源合理分配，避免单用户占用过多带宽，提高整体公平性。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash 自动切换节点如何提高网页访问速度？</h5></div>
+    <div class="panel-heading"><h5>SSR 的混淆和协议设置如何选择才能绕过封锁？</h5></div>
     <div class="panel-body">
-        Clash 结合策略组和延迟检测功能，可自动选择延迟低、稳定性高的节点处理网页流量。提高访问速度和稳定性，减少加载时间和浏览卡顿，优化网络体验。<hr />    </div>
+        选择模拟 HTTPS 的混淆方式如 tls1.2_ticket_auth，并搭配 AEAD 或协议插件，可以有效隐藏流量特征，降低被封锁风险。不同网络环境需测试选择最优组合。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Trojan 协议的安全性如何？</h5></div>
+    <div class="panel-heading"><h5>Sing-box 精确端口分流如何提升游戏连接？</h5></div>
     <div class="panel-body">
-        Trojan 使用与 HTTPS 类似的 TLS 加密通道，使其数据流难以与普通网页访问区分。它兼具隐蔽性与安全性，几乎无法被防火墙检测。Trojan 协议的主要优势在于稳定、安全、兼容性强，因此广受高级用户青睐。    </div>
+        Sing-box 可按端口设置流量分流规则，将游戏流量分配到低延迟节点。结合策略组使用，可保证游戏连接稳定，减少延迟和掉线，提高流畅度和网络体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Clash 自动切换节点如何提高网页访问速度？</h5></div>
+    <div class="panel-body">
+        Clash 结合策略组和延迟检测功能，可自动选择延迟低、稳定性高的节点处理网页流量。提高访问速度和稳定性，减少加载时间和浏览卡顿，优化网络体验。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -363,16 +363,16 @@ A：完全不需要。Shadowrocket是App Store上架的正规应用，功能完�
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/mianfei-vpn-2026-10-19.htm" title="10月19日免费VPN订阅 | 2025年18.9M/S|SSR节点/Clash节点/V2ray节点/Trojan节点/Shadowrocket节点/Singbox节点免费节点链接地址">10月19日免费VPN订阅 | 2025年18.9M/S|SSR节点/Clash节点/V2ray节点/Trojan节点/Shadowrocket节点/Singbox节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-22-vpn-proxy.htm" title="10月22日免费VPN订阅 | 2025年22.5M/S|Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/V2ray节点/SSR节点免费节点链接地址">10月22日免费VPN订阅 | 2025年22.5M/S|Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/V2ray节点/SSR节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/vpn-github-2026-10-25.htm" title="10月25日免费VPN订阅 | 2025年20M/S|SSR节点/V2ray节点/Clash节点/Shadowrocket节点/Trojan节点/Singbox节点免费节点链接地址">10月25日免费VPN订阅 | 2025年20M/S|SSR节点/V2ray节点/Clash节点/Shadowrocket节点/Trojan节点/Singbox节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/mianfei-vpn-2026-11-1.htm" title="11月1日免费VPN订阅 | 2025年20.9M/S|SSR节点/V2ray节点/Shadowrocket节点/Singbox节点/Clash节点/Trojan节点免费节点链接地址">11月1日免费VPN订阅 | 2025年20.9M/S|SSR节点/V2ray节点/Shadowrocket节点/Singbox节点/Clash节点/Trojan节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-10-29.htm" title="10月29日免费VPN订阅 | 2025年21.4M/S|SSR节点/Clash节点/V2ray节点/Trojan节点/Singbox节点/Shadowrocket节点免费节点链接地址">10月29日免费VPN订阅 | 2025年21.4M/S|SSR节点/Clash节点/V2ray节点/Trojan节点/Singbox节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-10-free-vpn-node.htm" title="11月10日免费VPN订阅 | 2026年19.3M/S|Singbox节点/SSR节点/Shadowrocket节点/Trojan节点/Clash节点/V2ray节点免费节点链接地址">11月10日免费VPN订阅 | 2026年19.3M/S|Singbox节点/SSR节点/Shadowrocket节点/Trojan节点/Clash节点/V2ray节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/mianfei-vpn-2026-10-23.htm" title="10月23日免费VPN订阅 | 2025年19.6M/S|Clash节点/Trojan节点/SSR节点/V2ray节点/Singbox节点/Shadowrocket节点免费节点链接地址">10月23日免费VPN订阅 | 2025年19.6M/S|Clash节点/Trojan节点/SSR节点/V2ray节点/Singbox节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-4-top-vpn-node.htm" title="11月4日免费VPN订阅 | 2025年20.4M/S|Singbox节点/Clash节点/SSR节点/Trojan节点/V2ray节点/Shadowrocket节点免费节点链接地址">11月4日免费VPN订阅 | 2025年20.4M/S|Singbox节点/Clash节点/SSR节点/Trojan节点/V2ray节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-16-free-vpn-node.htm" title="10月16日免费VPN订阅 | 2025年18.8M/S|SSR节点/Trojan节点/V2ray节点/Shadowrocket节点/Clash节点/Singbox节点免费节点链接地址">10月16日免费VPN订阅 | 2025年18.8M/S|SSR节点/Trojan节点/V2ray节点/Shadowrocket节点/Clash节点/Singbox节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/vpn-github-2026-11-17.htm" title="11月17日免费VPN订阅 | 2026年19.8M/S|Singbox节点/Trojan节点/V2ray节点/SSR节点/Clash节点/Shadowrocket节点免费节点链接地址">11月17日免费VPN订阅 | 2026年19.8M/S|Singbox节点/Trojan节点/V2ray节点/SSR节点/Clash节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/vpn-github-2026-10-17.htm" title="10月17日免费VPN订阅 | 2025年18.9M/S|Clash节点/Trojan节点/SSR节点/Singbox节点/V2ray节点/Shadowrocket节点免费节点链接地址">10月17日免费VPN订阅 | 2025年18.9M/S|Clash节点/Trojan节点/SSR节点/Singbox节点/V2ray节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/share-vpn-2026-10-15.htm" title="10月15日免费VPN订阅 | 2025年18.5M/S|Trojan节点/Singbox节点/SSR节点/V2ray节点/Clash节点/Shadowrocket节点免费节点链接地址">10月15日免费VPN订阅 | 2025年18.5M/S|Trojan节点/Singbox节点/SSR节点/V2ray节点/Clash节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-2-free-vpn-node.htm" title="11月2日免费VPN订阅 | 2025年20.9M/S|Singbox节点/Shadowrocket节点/Trojan节点/SSR节点/Clash节点/V2ray节点免费节点链接地址">11月2日免费VPN订阅 | 2025年20.9M/S|Singbox节点/Shadowrocket节点/Trojan节点/SSR节点/Clash节点/V2ray节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-12-free-vpn-node.htm" title="11月12日免费VPN订阅 | 2026年20.8M/S|V2ray节点/Clash节点/Singbox节点/Shadowrocket节点/Trojan节点/SSR节点免费节点链接地址">11月12日免费VPN订阅 | 2026年20.8M/S|V2ray节点/Clash节点/Singbox节点/Shadowrocket节点/Trojan节点/SSR节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-13.htm" title="11月13日免费VPN订阅 | 2026年22.5M/S|Singbox节点/Trojan节点/SSR节点/V2ray节点/Shadowrocket节点/Clash节点免费节点链接地址">11月13日免费VPN订阅 | 2026年22.5M/S|Singbox节点/Trojan节点/SSR节点/V2ray节点/Shadowrocket节点/Clash节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-21.htm" title="10月21日免费VPN订阅 | 2025年18.4M/S|Clash节点/Trojan节点/V2ray节点/SSR节点/Shadowrocket节点/Singbox节点免费节点链接地址">10月21日免费VPN订阅 | 2025年18.4M/S|Clash节点/Trojan节点/V2ray节点/SSR节点/Shadowrocket节点/Singbox节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-vpn-2026-11-19.htm" title="11月19日免费VPN订阅 | 2026年18.1M/S|Singbox节点/SSR节点/Clash节点/V2ray节点/Shadowrocket节点/Trojan节点免费节点链接地址">11月19日免费VPN订阅 | 2026年18.1M/S|Singbox节点/SSR节点/Clash节点/V2ray节点/Shadowrocket节点/Trojan节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-vpn-2026-11-3.htm" title="11月3日免费VPN订阅 | 2025年18.3M/S|Clash节点/Trojan节点/Singbox节点/SSR节点/Shadowrocket节点/V2ray节点免费节点链接地址">11月3日免费VPN订阅 | 2025年18.3M/S|Clash节点/Trojan节点/Singbox节点/SSR节点/Shadowrocket节点/V2ray节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-20-vpn-free.htm" title="11月20日免费VPN订阅 | 2026年18.4M/S|V2ray节点/Shadowrocket节点/SSR节点/Clash节点/Trojan节点/Singbox节点免费节点链接地址">11月20日免费VPN订阅 | 2026年18.4M/S|V2ray节点/Shadowrocket节点/SSR节点/Clash节点/Trojan节点/Singbox节点免费节点链接地址</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -384,7 +384,7 @@ A：完全不需要。Shadowrocket是App Store上架的正规应用，功能完�
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">15</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">22</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
